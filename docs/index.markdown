@@ -22,12 +22,15 @@ Here is my [Publications](https://scholar.google.com/citations?user=PDrc-BUAAAAJ
 
 
 ### Talks
-- *Computational Argumentation* in 2022 at Scads AI Summer School
-- *Instruction Fine-tuning using Alpaca* in 2024 at  PyData Meetup
+
+- Computational Argumentation* in 2022 at Scads AI Summer School in Leipzig
+- Instruction Fine-tuning using Alpaca* in 2024 at  PyData Meetup in Berlin
+- Exploring LLM Priming Strategies for Few-Shot Stance Classification at ArgMining in 2025 in Vienna
+- Tackling Subjective Tasks with Large Language Models in 2025 in NLP Colloquium in Goslar
 
 ### Chair
 - Argmining 2024
-- ACL 2025, EMNLP 2025
+- ARR 2025, EMNLP Demo Track 2025
 
 
 # Posts
